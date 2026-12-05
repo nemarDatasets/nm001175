@@ -1,0 +1,107 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ain, Yudhajit": {
+      "orcid": "0009-0008-3084-9132",
+      "affiliations": [
+        {
+          "name": "University of Calgary"
+        }
+      ]
+    },
+    "LeDrew, Libby": {
+      "orcid": "0009-0003-7121-7055",
+      "affiliations": [
+        {
+          "name": "University of Calgary"
+        }
+      ]
+    },
+    "Rai, Simrit": {
+      "orcid": "0009-0003-8065-5444",
+      "affiliations": [
+        {
+          "name": "University of Calgary"
+        }
+      ]
+    },
+    "Hofforth, Dakota": {
+      "orcid": "0009-0007-1710-4825",
+      "affiliations": [
+        {
+          "name": "University of Calgary"
+        }
+      ]
+    },
+    "Kam, Julia": {
+      "orcid": "0000-0002-2369-2148",
+      "affiliations": [
+        {
+          "name": "University of Calgary"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5683/SP4/RIWCTI",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001175",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001175",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Electroencephalographic Spectral Markers of Internal Attention Functions: Mental Time Travel and Theory of Mind",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "7.24 GB (59 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains scalp EEG recordings from 29 participants performing a task designed to engage mental time travel (MTT), theory of mind (ToM), or an internally-oriented mental arithmetic control condition. It supports investigation of whether EEG spectral markers are specific to MTT and ToM or reflect general engagement of internal attention. The data are a signal-identical BIDS conversion of the original Borealis release.",
+  "methods_description": "Scalp EEG was recorded with a Brain Products system at 500 Hz in BrainVision format while 29 participants performed a task with MTT, ToM, and Math (internal attention control) conditions.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "internal attention"
+    },
+    {
+      "term": "mental time travel"
+    },
+    {
+      "term": "theory of mind"
+    },
+    {
+      "term": "spectral power"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "928c51eb1547806935e0b8bb62c29609af8bc1ba1bfbee946cac98fa2f6364d4"
+}
