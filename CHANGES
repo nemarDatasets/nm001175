@@ -1,3 +1,9 @@
+1.0.2 2026-12-05
+  - EthicsApprovals now quotes only the sentence of the upstream README.txt that names the approving board (character-exact apart from the original line break), and the README ethics line repeats it.
+  - README: cut-off abstract ended at a sentence boundary, disclosed the repointed BrainVision DataFile/MarkerFile text references, stated the upstream version (1.0).
+  - HowToAcknowledge no longer refers to a publication that the record does not list.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

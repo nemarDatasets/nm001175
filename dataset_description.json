@@ -20,8 +20,8 @@
     "https://doi.org/10.5683/SP4/RIWCTI"
   ],
   "EthicsApprovals": [
-    "Shared Data/Materials License: CC BY-NC-SA 4.0 Research Ethics Approval: Study was approved by University of Calgarys Conjoined Health Research Ethics Board (CHREB 22-0826)."
+    "Study was approved by University of Calgary’s Conjoined Health Research Ethics Board (CHREB 22-0826)."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets and ReferencesAndLinks (Borealis Dataverse, version 1.0). The record states that a manuscript is under peer review; no publication is listed yet."
 }
