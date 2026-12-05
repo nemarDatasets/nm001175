@@ -1,0 +1,27 @@
+{
+  "Name": "Electroencephalographic Spectral Markers of Internal Attention Functions: Mental Time Travel and Theory of Mind",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-SA-4.0",
+  "Authors": [
+    "Ain, Yudhajit",
+    "LeDrew, Libby",
+    "Rai, Simrit",
+    "Hofforth, Dakota",
+    "Kam, Julia"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5683/SP4/RIWCTI",
+      "URL": "https://doi.org/10.5683/SP4/RIWCTI"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5683/SP4/RIWCTI"
+  ],
+  "EthicsApprovals": [
+    "Shared Data/Materials License: CC BY-NC-SA 4.0 Research Ethics Approval: Study was approved by University of Calgarys Conjoined Health Research Ethics Board (CHREB 22-0826)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
