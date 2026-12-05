@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Electroencephalographic Spectral Markers of Internal Attention Functions: Mental Time Travel and Theory of Mind",
+  "description": "Scalp EEG recorded from 29 participants performing a task that engaged mental time travel, theory of mind, or an internally oriented arithmetic control condition. The dataset supports characterization of EEG spectral markers specific to mental time travel and theory of mind, separate from the shared contribution of internal attention. It is a BIDS conversion of the original Borealis Dataverse release.",
+  "methods_description": "Scalp EEG was recorded with Brain Products amplifiers at 500 Hz while participants performed an experimental task with mental time travel, theory of mind, and Math (internally-oriented control) conditions. Data are stored in BrainVision format with markers also listed in events.tsv.",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Ain, Yudhajit": {
       "orcid": "0009-0008-3084-9132",
@@ -43,6 +48,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "internal attention"
+    },
+    {
+      "term": "mental time travel"
+    },
+    {
+      "term": "Theory of Mind",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D056345"
+    },
+    {
+      "term": "spectral power"
+    },
+    {
+      "term": "default mode network"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5683/SP4/RIWCTI",
@@ -60,14 +87,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Electroencephalographic Spectral Markers of Internal Attention Functions: Mental Time Travel and Theory of Mind",
-  "license": "CC-BY-NC-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "7.24 GB (59 files)"
   ],
@@ -79,29 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains scalp EEG recordings from 29 participants performing a task designed to engage mental time travel (MTT), theory of mind (ToM), or an internally-oriented mental arithmetic control condition. It supports investigation of whether EEG spectral markers are specific to MTT and ToM or reflect general engagement of internal attention. The data are a signal-identical BIDS conversion of the original Borealis release.",
-  "methods_description": "Scalp EEG was recorded with a Brain Products system at 500 Hz in BrainVision format while 29 participants performed a task with MTT, ToM, and Math (internal attention control) conditions.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "internal attention"
-    },
-    {
-      "term": "mental time travel"
-    },
-    {
-      "term": "theory of mind"
-    },
-    {
-      "term": "spectral power"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "928c51eb1547806935e0b8bb62c29609af8bc1ba1bfbee946cac98fa2f6364d4"
+  "source_hash": "76178948ae9324e31ebcd4ed35891dcdccfea3b8e39ba0be216ca73f806bf5dd"
 }
