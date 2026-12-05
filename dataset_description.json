@@ -23,5 +23,6 @@
     "Study was approved by University of Calgary’s Conjoined Health Research Ethics Board (CHREB 22-0826)."
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets and ReferencesAndLinks (Borealis Dataverse, version 1.0). The record states that a manuscript is under peer review; no publication is listed yet."
+  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets and ReferencesAndLinks (Borealis Dataverse, version 1.0). The record states that a manuscript is under peer review; no publication is listed yet.",
+  "DatasetDOI": "10.82901/nemar.nm001175"
 }
